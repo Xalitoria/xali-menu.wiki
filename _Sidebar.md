@@ -1,24 +1,16 @@
-### Getting Started
-* [Home](Home)
-* [Installation](Installation)
-* [Configuration](Configuration)
+**XaliMenu**
 
-### Creating Menus
-* [Menu Format](Menu-Format)
-* [Actions and Conditions](Actions-and-Conditions)
-* [Web Editor and Relay](Web-Editor-and-Relay)
+Docs moved to [wiki.xalitoria.com](https://wiki.xalitoria.com/xali-menu/).
 
-### Administration
-* [Commands and Permissions](Commands-and-Permissions)
-* [Troubleshooting](Troubleshooting)
+- [Overview](https://wiki.xalitoria.com/xali-menu/)
+- [Installation](https://wiki.xalitoria.com/xali-menu/installation/)
+- [Configuration](https://wiki.xalitoria.com/xali-menu/configuration/)
+- [Menu Format](https://wiki.xalitoria.com/xali-menu/menu-format/)
+- [Actions and Conditions](https://wiki.xalitoria.com/xali-menu/actions-and-conditions/)
+- [Web Editor and Relay](https://wiki.xalitoria.com/xali-menu/web-editor-and-relay/)
+- [Commands and Permissions](https://wiki.xalitoria.com/xali-menu/commands-and-permissions/)
+- [Public API](https://wiki.xalitoria.com/xali-menu/public-api/)
+- [Extensions](https://wiki.xalitoria.com/xali-menu/extensions/)
+- [Troubleshooting](https://wiki.xalitoria.com/xali-menu/troubleshooting/)
 
-### Extending XaliMenu
-* [Public API](Public-API)
-* [Extensions](Extensions)
-
-### Links
-* [Repository](https://github.com/Xalitoria/xali-menu)
-* [README](https://github.com/Xalitoria/xali-menu/blob/main/README.md)
-* [Full Schema Reference](https://github.com/Xalitoria/xali-menu/blob/main/REFERENCE.md)
-* [Releases](https://github.com/Xalitoria/xali-menu/releases)
-* [Issues](https://github.com/Xalitoria/xali-menu/issues)
+[XaliMenu Web Editor](https://menu.xali.to)

@@ -1,1 +1,1 @@
-[Repository](https://github.com/Xalitoria/xali-menu) · [README](https://github.com/Xalitoria/xali-menu/blob/main/README.md) · [Menu Reference](https://github.com/Xalitoria/xali-menu/blob/main/REFERENCE.md) · [Issues](https://github.com/Xalitoria/xali-menu/issues)
+Documentation has moved to **[wiki.xalitoria.com/xali-menu/](https://wiki.xalitoria.com/xali-menu/)** · [All Xalitoria Docs](https://wiki.xalitoria.com/)
